@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+:root{--primary:#0b6655;--secondary:#f5b942;--dark:#172b27;--light:#f7f9f8}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;color:var(--dark)}
+.navbar{background:rgba(15,35,30,.95);padding:18px 0}
+.navbar-brand{font-size:22px}.navbar-brand span{color:var(--secondary)}
+.nav-link{color:white!important;margin:0 8px;font-size:14px}
+.nav-link:hover{color:var(--secondary)!important}
+.hero{min-height:100vh;position:relative;display:flex;align-items:center;background:url('https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=1800') center/cover no-repeat}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.75),rgba(0,0,0,.15))}
+.hero-content{position:relative;color:white;z-index:2;padding-top:80px}
+.hero-label,.section-label{color:var(--primary);font-size:13px;font-weight:700;letter-spacing:3px}
+.hero-label{color:var(--secondary)}
+.hero h1{font-size:clamp(40px,6vw,72px);font-weight:800;margin:20px 0}
+.hero h1 span{color:var(--secondary)}
+.hero p{max-width:550px;line-height:1.9;margin-bottom:30px}
+.section-padding{padding:90px 0}
+.section-title{font-size:36px;font-weight:700;margin:15px 0}
+.section-description{max-width:750px;margin:20px auto;line-height:1.9;color:#666}
+.section-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:35px}
+.view-link{color:var(--primary);text-decoration:none;font-weight:600}
+.tour-card{background:white;border-radius:15px;overflow:hidden;transition:.3s;box-shadow:0 5px 20px rgba(0,0,0,.07);height:100%}
+.tour-card:hover{transform:translateY(-8px)}
+.tour-card img{width:100%;height:250px;object-fit:cover}
+.tour-info{padding:22px}.tour-info h5{font-weight:700}
+.tour-info p{color:#777;font-size:14px;line-height:1.8}
+.tour-info a:not(.btn){color:var(--primary);text-decoration:none;font-weight:600}
+.about-image{width:100%;height:420px;object-fit:cover;border-radius:15px}
+.cta-section{padding:90px 20px;background:var(--primary);color:white}
+.cta-section h2{font-size:35px;font-weight:700}.cta-section p{margin:20px 0}
+.btn-warning{background:var(--secondary);border:none;font-weight:600;padding:12px 25px}
+.btn-warning:hover{background:#e5a72e}
+footer{padding:45px 0;background:#142722;color:white}
+footer p{color:#b9c4bf;font-size:14px}.copyright{margin-top:20px}
+.page-hero{padding:130px 20px 80px;background:linear-gradient(rgba(11,50,42,.85),rgba(11,50,42,.85)),url('https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=1600') center/cover no-repeat;color:white}
+.page-hero span{color:var(--secondary);font-weight:700;letter-spacing:3px;font-size:13px}
+.page-hero h1{font-size:clamp(32px,5vw,50px);font-weight:800;margin:20px 0}
+.page-hero p{color:#eee}
+.tour-info ul{padding-left:20px;color:#666;font-size:14px;line-height:2}
+.tour-info h6{font-weight:700;margin-top:15px}
+.price-box{background:#f0f7f4;border:1px solid #dcebe4}
+.form-control,.form-select{padding:12px;border-radius:8px}
+.form-label{font-weight:600}
+@media(max-width:768px){.hero{min-height:85vh}.section-padding{padding:65px 0}.section-title{font-size:28px}.section-heading{align-items:flex-start;gap:15px;flex-direction:column}.about-image{height:300px}}
